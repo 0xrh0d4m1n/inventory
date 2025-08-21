@@ -120,3 +120,5 @@ https://vpnkar.epam.com:443
 http://telemetry-transit.stage.connect.epm-plx.projects.epam.com:80
 http://tad.lab.epam.com:80
 http://share.epam.com:80
+
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
