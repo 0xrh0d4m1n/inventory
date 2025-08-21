@@ -2706,3 +2706,5 @@ http://ru.coursera.org:80
 https://zh-tw.coursera.org:443
 http://vpn-uploadgcpmy.labs.coursera.org:80
 https://www-cloudfront-alias.coursera.org:443
+
+http://mp9f95qlr5w6g9:y1elpx1zic9qvx@p.proxik.cloud:8080
